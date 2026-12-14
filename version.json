@@ -1,19 +1,14 @@
 {
     "has_update":  true,
-    "latest_version":  "3.5.0",
+    "latest_version":  "3.5.1",
     "min_required_version":  "3.0.0",
-    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.5.0/MedicalLabSystem_V3.exe",
-    "sha256":  "93b0a3ba96cc077f3d8fe11242550575d2501cf06bffd8cd2efa244d490a58c8",
-    "signature":  "C5wXu3L6ASsEGwpKhDFf0+r8mlPwoSuFLe0M/wBAJnbX4VD7DOuLG/lLW7294g/TpvM//bXfCqdRu1U9VNaGSZgZ7TlLQ2SjIKpwUbCaEsJsLUdkNHGTitmiD1fRP3SumnkvyR7Cjf1B80rNUwXb0wnMxWtyXL2bmZm90WeUt0I5wH+w1fiU5hSlo6y2IEXYMfX/XLWbBc1IBJYygKDL61pbaA6DzeDIvGaVg/8C0GhWgHIeUiIuy6aQeYFU8ANqGkN0y1+lxvYiwFlfjve1X9tehDQ606Hf+JqTxuCMtcGodPMJ5SNLto8WW1gjtGM4IhhkMnIC/naVXGdp8btRI7+tbuSooXMKW5R2H7f4FtyBezqyXQcfZr1D4JA58CrI7iCEB1xfj/vHhmJaoNgm5IDQ0SvO8WycpSCUCVgKc3ZQ+gm3HqW9iznFVyJySwXpouCliojb/BhSMWvHJU+8S/E7GPNth7sqmWXsfwCPL0DwWW2CRN/l9wGq3xqLifPF",
+    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.5.1/MedicalLabSystem_V3.exe",
+    "sha256":  "5613eadab12c32f8a1bfbd6005e90a1f3f8d2df7f25cf863c6580b8e9257d7ec",
+    "signature":  "LgLE7bV/MhY2K5UuoERL6CqUyGCidKl7oq9RK1IC9UEUXa4NtJr/cAfmKYf51u5+QlZksjjY5g0n9WjIH821qa4mgSVGurFHYXUlEd2KmgpZbwFa66N95cL8yX3CHopb5aN2JONToxZtPOrqCvLkRPGonpRgb4Y6l7AJDIJf9r0bvOd3riko8TBJq6pSF4Gz+B0l+kIaGJIUjFSEs9vAV5Tzapg9auCKBmabLYkkZer9Yx4BP6CP7KZR9eN2kbXXjiyig5nM9Y9eGWIRGJNhvAbZW0whaen9z5ZLUjpTu4dyno7F5E+Z61rwnj8drigmxS2oXfj3jmaHje7zB0kR7aZbaUQkACzcOoXa2AijE4JP8RSv780K+7P7Rlhi5UkliekPcGccF/G3SRM8ApMMdPUAEeIRAUuY+vI56UaDH+tl44cq9/Ti4JRjxwrdsC3L+k4Zznh5YxJ86NGr/bvT68hL8266wXkgC1eBMM3VfjUiiOYvJ63s9lePqdubvTDk",
     "file_size":  "8.49 MB",
     "release_date":  "2026-12-14",
-    "title":  "يتوفر تحديث جديد للمنظومة (V3.5.0)",
+    "title":  "يتوفر تحديث جديد للمنظومة (V3.5.1)",
     "changelog":  [
-                      "إصلاح اختفاء الشيتات المخصصة بعد إغلاق البرنامج (الحفظ صار على القرص مع نسخ احتياطي يومي)",
-                      "إصلاح الإعدادات اللي ترجع للقيم القديمة بعد إعادة التشغيل، وتفعيل كل خيارات الإعدادات",
-                      "إصلاح نظام التحديث (كان يعرض نجاح وهمي)، والتحديثات صارت موقّعة رقمياً",
-                      "إصلاح قفز زر Enter على حقلين ومعادلات الدهون والأرقام العربية",
-                      "إضافة نافذة أرشيف المرضى (حفظ، بحث، فتح، مقارنة، تصدير واستيراد)",
-                      "إغلاق ثغرات أمنية بالترخيص والسيرفر المحلي"
+                      "المعادلة الافتراضية للدهون صارت سامبسون (NIH 2020) المعتمدة عالمياً بدل تساي غير القياسية"
                   ]
 }
