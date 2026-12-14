@@ -1,20 +1,19 @@
 {
-  "has_update": true,
-  "latest_version": "3.3.0",
-  "min_required_version": "3.0.0",
-  "download_url": "https://github.com/seenorht/med-lab-releases/releases/download/v3.3.0/MedicalLabSystem_V3.exe",
-  "package_url": "https://github.com/seenorht/med-lab-releases/releases/download/v3.3.0/MedicalLabSystem_V3_Update_Package_V3.3.zip",
-  "file_size": "8.45 MB",
-  "release_date": "2026-11-15",
-  "title": "🚀 يتوفر تحديث سحابي جديد للمنظومة (V3.3.0)",
-  "changelog": [
-    "حذف العنوان ورقم الهاتف من تذييل CBC لتخصيص تقارير الطباعة لكافة المختبرات والأطباء",
-    "نظام الشيتات المخصصة المتعددة وإمكانية فتح عدة شيتات لنفس المريض مع الطباعة المجمعة",
-    "مكتبة التحاليل الشاملة (أكثر من 80 تحليلاً بـ 7 تخصصات طبية) مع بحث فوري ذكي",
-    "8 باقات وقوالب جاهزة (فحص شامل، كلى، كبد، درقية، سكري، عمليات، فيتامينات، مفاصل، GUE)",
-    "إمكانية حفظ قوالب وباقات مخصصة واسترجاعها بضغطة زر",
-    "قالب طباعة CBC (رأس وتذييل) للطباعة المباشرة فوق أوراق أجهزة الـ CBC مع شريط المعايرة الملمترية",
-    "معادلة فريدوالد التفاعلية لحساب دهون الدم وتلوين تلقائي للقيم الحرجة حسب جنس المريض",
-    "مؤشر امتلاء صفحة A4 وخيارات كثافة الجدول (مريح / متوسط / مدمج) لضمان صفحة واحدة"
-  ]
+    "has_update":  true,
+    "latest_version":  "3.5.0",
+    "min_required_version":  "3.0.0",
+    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.5.0/MedicalLabSystem_V3.exe",
+    "sha256":  "93b0a3ba96cc077f3d8fe11242550575d2501cf06bffd8cd2efa244d490a58c8",
+    "signature":  "C5wXu3L6ASsEGwpKhDFf0+r8mlPwoSuFLe0M/wBAJnbX4VD7DOuLG/lLW7294g/TpvM//bXfCqdRu1U9VNaGSZgZ7TlLQ2SjIKpwUbCaEsJsLUdkNHGTitmiD1fRP3SumnkvyR7Cjf1B80rNUwXb0wnMxWtyXL2bmZm90WeUt0I5wH+w1fiU5hSlo6y2IEXYMfX/XLWbBc1IBJYygKDL61pbaA6DzeDIvGaVg/8C0GhWgHIeUiIuy6aQeYFU8ANqGkN0y1+lxvYiwFlfjve1X9tehDQ606Hf+JqTxuCMtcGodPMJ5SNLto8WW1gjtGM4IhhkMnIC/naVXGdp8btRI7+tbuSooXMKW5R2H7f4FtyBezqyXQcfZr1D4JA58CrI7iCEB1xfj/vHhmJaoNgm5IDQ0SvO8WycpSCUCVgKc3ZQ+gm3HqW9iznFVyJySwXpouCliojb/BhSMWvHJU+8S/E7GPNth7sqmWXsfwCPL0DwWW2CRN/l9wGq3xqLifPF",
+    "file_size":  "8.49 MB",
+    "release_date":  "2026-12-14",
+    "title":  "يتوفر تحديث جديد للمنظومة (V3.5.0)",
+    "changelog":  [
+                      "إصلاح اختفاء الشيتات المخصصة بعد إغلاق البرنامج (الحفظ صار على القرص مع نسخ احتياطي يومي)",
+                      "إصلاح الإعدادات اللي ترجع للقيم القديمة بعد إعادة التشغيل، وتفعيل كل خيارات الإعدادات",
+                      "إصلاح نظام التحديث (كان يعرض نجاح وهمي)، والتحديثات صارت موقّعة رقمياً",
+                      "إصلاح قفز زر Enter على حقلين ومعادلات الدهون والأرقام العربية",
+                      "إضافة نافذة أرشيف المرضى (حفظ، بحث، فتح، مقارنة، تصدير واستيراد)",
+                      "إغلاق ثغرات أمنية بالترخيص والسيرفر المحلي"
+                  ]
 }

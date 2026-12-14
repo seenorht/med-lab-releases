@@ -1,92 +1,48 @@
-﻿# ==============================================================================
-# منظومة المختبر الطبي - أداة التحديث السحابي التلقائي الفوري (V3.3.0 Cloud Updater)
-# ==============================================================================
+﻿# Medical Lab System - cloud updater (manual fallback for the in-app update button)
+# Usage on a lab PC:  irm https://raw.githubusercontent.com/seenorht/med-lab-releases/main/update.ps1 | iex
+# Downloads the latest exe named in version.json and installs it ONLY if its RSA signature verifies.
 
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
-[System.Net.ServicePointManager]::SecurityProtocol = [System.Net.SecurityProtocolType]::Tls12 -bor [System.Net.SecurityProtocolType]::Tls11 -bor [System.Net.SecurityProtocolType]::Tls
+[System.Net.ServicePointManager]::SecurityProtocol = [System.Net.SecurityProtocolType]::Tls12
 
-Write-Host ""
-Write-Host "========================================================================" -ForegroundColor Cyan
-Write-Host "   🏥 منظومة المختبر الطبي المتقدمة - التحديث السحابي الفوري V3.3.0     " -ForegroundColor Yellow
-Write-Host "========================================================================" -ForegroundColor Cyan
-Write-Host ""
+$PublicKeyXml = '<RSAKeyValue><Modulus>y1TnarK88G+t7nl2clOr8uR1cct2qBcUQo3CK+Hn/WvYae/Onqg+qUKifuCrM+J6zcQRpv48+keN2NUje030qVzP4uO3matfiojYxxJ80cRbPO5+IX5VDGvO5u9Qtpq+tdLc25jbkNo2cVNQJh0Ih22eWQOwQ1P/7gBLQvK3BjJHHR6jgbYczjO533E5tpDtzm5U+pVW1QJdCFEIaVbA5pAKvSfx0q981H6gsciavYFqxa0mU5cHrZexTlz8/xifUPuA//HXINDQR30+ojNuiNKSVCsLdodEXPpff336E3kKYyq8QEKPB7T8wFfRNLDyDLeQ/PLkS7yoClgKmyObyvayGW1yGLYVfzYNTu8NiOEZ9r1wmj3AdkB50xrC+e8f2Fzj3EF0t1G5kchsDqgyjv80C3OJ/pt7mCrEF7jaF4GlSsTh7v5ZjpPcpG38BlXXahKrVwEJMt+RsMUizwGoH4QSwN1pkJo09BdvGYnXM1Qrh4CJPoV6s3VNu8nlY6VR</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>'
+$VersionUrl = "https://raw.githubusercontent.com/seenorht/med-lab-releases/main/version.json"
 
-$downloadUrl = "https://github.com/seenorht/med-lab-releases/releases/download/v3.3.0/MedicalLabSystem_V3.exe"
-$desktopPath = [System.IO.Path]::Combine([System.Environment]::GetFolderPath([System.Environment+SpecialFolder]::Desktop), "MedicalLabSystem_V3.exe")
-$currentDirExe = [System.IO.Path]::Combine($PSScriptRoot, "MedicalLabSystem_V3.exe")
+function Fail($msg) { Write-Host "❌ $msg" -ForegroundColor Red; exit 1 }
 
-# 1. تحديد مسار تثبيت المنظومة الحالي
-$targetExe = $desktopPath
+Write-Host "🏥 منظومة المختبر الطبي - التحديث السحابي" -ForegroundColor Cyan
+
+try { $manifest = Invoke-RestMethod -Uri $VersionUrl -UseBasicParsing } catch { Fail "تعذر قراءة معلومات الإصدار: $($_.Exception.Message)" }
+$url = [string]$manifest.download_url
+if ($url -notmatch '^https://github\.com/seenorht/med-lab-releases/releases/download/') { Fail "رابط التحديث غير موثوق." }
+if (-not $manifest.signature) { Fail "التحديث غير موقّع رقمياً." }
+
+# Locate the installed exe (running process > Desktop)
+$targetExe = Join-Path ([Environment]::GetFolderPath('Desktop')) "MedicalLabSystem_V3.exe"
 $procs = Get-Process -Name "MedicalLabSystem_V3" -ErrorAction SilentlyContinue
-if ($procs) {
-    try {
-        $firstProcPath = $procs[0].MainModule.FileName
-        if ($firstProcPath -and (Test-Path $firstProcPath)) {
-            $targetExe = $firstProcPath
-        }
-    } catch {}
-} elseif (Test-Path $currentDirExe) {
-    $targetExe = $currentDirExe
-}
+if ($procs) { try { $p = $procs[0].MainModule.FileName; if ($p) { $targetExe = $p } } catch {} }
+Write-Host "🎯 المسار: $targetExe"
 
-Write-Host "🎯 مسار المنظومة المستهدف: $targetExe" -ForegroundColor White
-
-# 2. إيقاف أي نسخة قيد التشغيل حالياً
-if ($procs) {
-    Write-Host "⏳ جاري إغلاق النسخة المفتوحة حالياً لتطبيق التحديث..." -ForegroundColor Yellow
-    Stop-Process -Name "MedicalLabSystem_V3" -Force -ErrorAction SilentlyContinue
-    Start-Sleep -Seconds 1
-}
-
-# 3. تنزيل الإصدار V3.3.0 السحابي مباشرة
-$tempExe = "$targetExe.cloud_new"
-Write-Host "🌐 جاري الاتصال بالسحابة وتنزيل الإصدار V3.3.0 (8.45 MB)..." -ForegroundColor Cyan
-
+Write-Host "🌐 تنزيل الإصدار $($manifest.latest_version)..." -ForegroundColor Cyan
 try {
     $wc = New-Object System.Net.WebClient
-    $wc.Headers.Add("User-Agent", "MedicalLabSystem-CloudUpdater/3.3.0")
-    $wc.DownloadFile($downloadUrl, $tempExe)
-} catch {
-    Write-Host "❌ فشل التنزيل من السحابة: $($_.Exception.Message)" -ForegroundColor Red
-    Write-Host "يرجى التحقق من اتصال الإنترنت والمحاولة مرة أخرى." -ForegroundColor Yellow
-    Exit 1
-}
+    $wc.Headers.Add("User-Agent", "MedicalLabSystem-CloudUpdater")
+    $bytes = $wc.DownloadData($url)
+} catch { Fail "فشل التنزيل: $($_.Exception.Message)" }
 
-# 4. فحص سلامة الملف المُنزّل
-if (Test-Path $tempExe) {
-    $fileSize = (Get-Item $tempExe).Length
-    if ($fileSize -lt 7000000) {
-        Write-Host "❌ حجم الملف غير مكتمل ($fileSize بايت). تم إلغاء الاستبدال حفاظاً على النظام." -ForegroundColor Red
-        Remove-Item $tempExe -Force -ErrorAction SilentlyContinue
-        Exit 1
-    }
-} else {
-    Write-Host "❌ لم يتم العثور على الملف المُنزّل." -ForegroundColor Red
-    Exit 1
+$rsa = New-Object System.Security.Cryptography.RSACryptoServiceProvider
+$rsa.PersistKeyInCsp = $false
+$rsa.FromXmlString($PublicKeyXml)
+if (-not $rsa.VerifyData($bytes, "SHA256", [Convert]::FromBase64String([string]$manifest.signature))) {
+    Fail "توقيع الملف غير صحيح. تم إلغاء التحديث حفاظاً على الجهاز."
 }
+Write-Host "🔐 التوقيع الرقمي صحيح." -ForegroundColor Green
 
-# 5. استبدال الملف القديم بالإصدار الجديد مع الحفاظ على ملف الترخيص
+if ($procs) { Stop-Process -Name "MedicalLabSystem_V3" -Force -ErrorAction SilentlyContinue; Start-Sleep -Seconds 1 }
 try {
-    if (Test-Path $targetExe) {
-        Remove-Item $targetExe -Force -ErrorAction SilentlyContinue
-    }
-    Move-Item -Path $tempExe -Destination $targetExe -Force
-    Write-Host "✅ تم استبدال وتثبيت الإصدار V3.3.0 بنجاح تام!" -ForegroundColor Green
-} catch {
-    Write-Host "❌ تعذر استبدال الملف: $($_.Exception.Message)" -ForegroundColor Red
-    Exit 1
-}
+    if (Test-Path $targetExe) { Copy-Item $targetExe "$targetExe.bak" -Force }
+    [IO.File]::WriteAllBytes($targetExe, $bytes)
+} catch { Fail "تعذر استبدال الملف: $($_.Exception.Message)" }
 
-# 6. إعادة تشغيل المنظومة المحدثة
-Write-Host "🚀 جاري تشغيل منظومة المختبر الطبي V3.3.0..." -ForegroundColor Cyan
+Write-Host "✅ تم التحديث إلى $($manifest.latest_version). ملف الترخيص والبيانات لم تتغير." -ForegroundColor Green
 Start-Process -FilePath $targetExe
-
-Write-Host ""
-Write-Host "========================================================================" -ForegroundColor Green
-Write-Host "  ✨ اكتمل التحديث السحابي بنجاح! المنظومة تعمل الآن بالإصدار V3.3.0   " -ForegroundColor Green
-Write-Host "  - نظام الشيتات المخصصة المتعددة والطباعة المجمعة                     " -ForegroundColor White
-Write-Host "  - مكتبة التحاليل الطبية الشاملة (80+ تحليل) والباقات الجاهزة          " -ForegroundColor White
-Write-Host "  - قالب طباعة CBC مع إزالة العنوان ورقم الهاتف من التذييل              " -ForegroundColor White
-Write-Host "  - ترخيص النظام وملف license.lic محفوظ بالكامل دون أي تعديل            " -ForegroundColor White
-Write-Host "========================================================================" -ForegroundColor Green
-Write-Host ""
