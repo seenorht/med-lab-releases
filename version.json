@@ -1,17 +1,16 @@
 {
     "has_update":  true,
-    "latest_version":  "3.6.0",
+    "latest_version":  "3.6.1",
     "min_required_version":  "3.0.0",
-    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.6.0/MedicalLabSystem_V3.exe",
-    "sha256":  "e98c1774f6436c3274c1e4a550e77284acad99d36395726110f914cb8afa07f2",
-    "signature":  "j+3h985BGQunpQrJG90eMF6+afKhlPJe0TU9IhsUNf/H08pG9Whr4FRUl7hDEUtZFaDCaBwlVY9oscygQKAB2e/2poAYhJPw5xeXf4GnyxhmvZJTtmOjVC0QH+n+wy3mTV7YDfPeC+JTDAdi+D3l0sUbAwx1xlcM0iYMzbRCm8VdPXshGMM+ATI7ecjQUpeOjcyMSgORCttQJhP7XCVQMj+ZJYEey6XkcjoRVua9G6ZLij97mb7LXhPC/TZOa5X2QUBgmsQ6njoOPo2G6Mf3P1SZq+p/VqtzG9yzcwclcPU6qC9VZ054CbVNE+t28o0iJWSFj6xwJ0mbBFgBFcMgI/ZwKnBWatR9Sm1K8+hBsiwCgSjZPg4rOhS0Vi0zzZGYBB3HSYmNBK9Q10vhoGqEwHIBG43CXpbfWmqmNcei5C9fWiE8o3lhUdpZgfBuBp8Mi4tTOvn5cj80MwEoQlUFkzGf2mdAOKhSizdqualJUAFY/hUx9evKyLGgM0kqeBK0",
-    "file_size":  "8.86 MB",
+    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.6.1/MedicalLabSystem_V3.exe",
+    "sha256":  "b66b9617166bd4d1cfb64be0481bbb5b02e6d91eca7ef256283284ad1cd25ac1",
+    "signature":  "K0hpJvrEfspx4NrK/AkUMLrLy60EvX5/qg/SJ5kcpTvXWTUdGnZpn0M7sflEl4Z39du0Yt49GjsQ/BlEdIGY/d/I2C15AO6AsBZcgO6W3WLMmLuUV1f8FiGwlAcBQG+qkGTVzveeUwDB2XXyWj9VKgPnun9Hu8gI7RMD1e0Uqr1Iy8DobqN6kSAcYBZuYMn+SJDH7D/STk+idFo2nAxUHaoMyWQswDQW0EgsZsRaOT3xhIPdWX6JGQww3+cp0ViwGm/zfWjoB/MMWtvERljRGt3UPYdJP7DqY/Ql+ymrmsMixpl4NFVzhVNboJbBIOkAa4PTKiTt5svvnAedunJYatRZVUy1VEBjdRd0qlRWrg8h6vAjcbo8QxBViMqLAIh0SrE6f4mgWv1Gs3xrllOtcCeYjTh/X245w+ExrqMEQFktjAPG/ipBT8oMcITJ8fGP2dI/Zm2Q9Uc6bvaaZh7zNsmIpriETVvhZAZedieGpPW/HZjq8jNgLTgGCO+SNzjy",
+    "file_size":  "8.88 MB",
     "release_date":  "2026-12-14",
-    "title":  "يتوفر تحديث جديد للمنظومة (V3.6.0)",
+    "title":  "يتوفر تحديث جديد للمنظومة (V3.6.1)",
     "changelog":  [
-                      "إعادة بناء الواجهة من جديد: أثبت وبنفس الشكل",
-                      "تعديلات صفوف الشيتات 1-5 صارت تنحفظ",
-                      "محرك واحد للأعلام بالشاشة والطباعة",
-                      "الأرشيف ما يضيف عمر وهمي"
+                      "شكل أرتب: أيقونات موحدة وخط وألوان جديدة",
+                      "الأزرار العامة فوق وشريط عمل واحد",
+                      "قوائم المزيد والمظهر وزر طباعة واحد"
                   ]
 }
