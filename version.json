@@ -1,14 +1,14 @@
 {
     "has_update":  true,
-    "latest_version":  "3.5.1",
+    "latest_version":  "3.5.2",
     "min_required_version":  "3.0.0",
-    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.5.1/MedicalLabSystem_V3.exe",
-    "sha256":  "5613eadab12c32f8a1bfbd6005e90a1f3f8d2df7f25cf863c6580b8e9257d7ec",
-    "signature":  "LgLE7bV/MhY2K5UuoERL6CqUyGCidKl7oq9RK1IC9UEUXa4NtJr/cAfmKYf51u5+QlZksjjY5g0n9WjIH821qa4mgSVGurFHYXUlEd2KmgpZbwFa66N95cL8yX3CHopb5aN2JONToxZtPOrqCvLkRPGonpRgb4Y6l7AJDIJf9r0bvOd3riko8TBJq6pSF4Gz+B0l+kIaGJIUjFSEs9vAV5Tzapg9auCKBmabLYkkZer9Yx4BP6CP7KZR9eN2kbXXjiyig5nM9Y9eGWIRGJNhvAbZW0whaen9z5ZLUjpTu4dyno7F5E+Z61rwnj8drigmxS2oXfj3jmaHje7zB0kR7aZbaUQkACzcOoXa2AijE4JP8RSv780K+7P7Rlhi5UkliekPcGccF/G3SRM8ApMMdPUAEeIRAUuY+vI56UaDH+tl44cq9/Ti4JRjxwrdsC3L+k4Zznh5YxJ86NGr/bvT68hL8266wXkgC1eBMM3VfjUiiOYvJ63s9lePqdubvTDk",
-    "file_size":  "8.49 MB",
+    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.5.2/MedicalLabSystem_V3.exe",
+    "sha256":  "d3a69c3adbbbbfbbf6155af8db69f45886965f4b58512ad138229097f3aad350",
+    "signature":  "r5AgECyEXBrc891SlVU3UI3HLnPmEZxYWqy4Q3moF0TLtXKKDtuIQSqEOPVTNrAG7pBdC3/4C83Cg0F/9/aolh4KFA20eqGjduDxJQMRItv3XT+wcTPJiE4BdE15uinue3IMiUm3lDe/4mZdcVnCWOetESjcfAMZnxwRn3NeKF+jDhcGbUFFZMAzI6qMOB0LRwu9LTUmxx3xFIq3H2u1XX+dIrn5rDcdtJprHUlOeYwSlU9wvib/NOnNHVNjoAEY7XOO89luYO2Uqf6FyyLsJGkHLiaDkosMSn8haFSJPOaw8p3aUr39S3RQS2xSpgptEHx/b+OphISiPuU0kOnv+JLerJixTBO6MSfDxpHz14qDugDqZTyZ6eWMS8lkBokGmp73t/t0Cs/tSSoRuM1a4rM3+sV/ezvYWTnkOP/t3qJOBurfyI//4zXOKlTkpQjH7iR+hXcFS2oOTVPQFUfV56cQkNbOdXhyfPtDDPL9GD2uyO1N708J8NJXouwZMjxC",
+    "file_size":  "9.1 MB",
     "release_date":  "2026-12-14",
-    "title":  "يتوفر تحديث جديد للمنظومة (V3.5.1)",
+    "title":  "يتوفر تحديث جديد للمنظومة (V3.5.2)",
     "changelog":  [
-                      "المعادلة الافتراضية للدهون صارت سامبسون (NIH 2020) المعتمدة عالمياً بدل تساي غير القياسية"
+                      "إصلاح شعار المختبر المفقود (الصور صارت مدمجة داخل البرنامج)"
                   ]
 }
