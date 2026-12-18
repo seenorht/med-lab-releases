@@ -1,1 +1,17 @@
-{"has_update": true, "latest_version": "3.8.1", "min_required_version": "3.0.0", "download_url": "https://github.com/seenorht/med-lab-releases/releases/download/v3.8.1/MedicalLabSystem_V3.exe", "sha256": "40cf5606a26261bfda37c22edaa0a6d516c4fcb7b51d37727ee871f91941b2c2", "signature": "sSlZE9Cwj3JCPrsT1c3Ui01MMSokfkGFJhZ0Xt+bgY2nr1TyI47ooR+6rDx7e6g7HNNnHX0uI6vePsdR3bgFjItLxIkKg6SO3OHdB+ox1B1WOxIaoZmraj1bYb7h2SANRWkr53lAi3emH5HzPMPuwKlN0fd45KvrOIVoHbgYUE23SjHPIHGwwsPBrOPsSza90PjkQ51DHK5lBMBq7M0kvVvUCkwnWZPFDUCCTxvHfQqt2kyWjoeOlbF9Qv5dOuWppw5OTgtIojqJ3gPn6zDEfCnLT2Y9hvmEjLc8OQqLKdEma8n3FluQAvmBLgnZaH9d5vf4SYF+3pBL2zUbHzJX2eUJyKd0UR/6vtFlVB8RiFBchAxUnjTeireOgx7d7ls3oo9ez0rA0/Dc9yaZJeVPpQuiV7ZUkRCF1Pim3yhwgQKMUd2pAYkkLm2WzhM+4Sez28Zx6D6lo06JtaQCM+JRjTrdAy6B9CBD0TtbrjqaqLRolOnB46j+lHFZ04OqDjp6", "file_size": "8.45 MB", "release_date": "2026-12-18", "title": "يتوفر تحديث جديد للمنظومة (V3.8.1)", "changelog": ["تبويب المرضى: مرضى اليوم مع السعر وحالة الدفع وعلامة الطباعة", "إزالة قوائم الأسعار"]}
+{
+    "has_update":  true,
+    "latest_version":  "3.9.0",
+    "min_required_version":  "3.0.0",
+    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.9.0/MedicalLabSystem_V3.exe",
+    "sha256":  "163fab84eaef18969d1dadae17f32a52fe58916f47f960bfcbaa4753bdb56fce",
+    "signature":  "LpQHbYdNPAd2pHvywVblIFaSNCGQ2g8k773uzx3o6/1Hrez8EMDAVkrcDBNTqqxuxf6SfGjjlqi6HNCT3oe6ujz3XxhwIAJfgCv8we+Q8W/9dYPOQYm5yVwCsHy68s0uRs+zEkUbOoLqsrCUSnDS7KQ1H9VDg9TEtueP4bSyYqIUlnQJyXb7oxoehvky3NgyWJ2pzCqM5dPwttET4bQc/oWGGQYwS+cyGhwXd2xuEI3w1mRAbkF4TI7zqoLQInumV8MxBL4ZzwVAKM1T/NUN2j8n+I4Bat0dwMQdYGmSld/KYaWrCSQVOO6tVnDunxHtkhXvA2lp6WOVy3nUiH7Cow/ljgt10Yk4zrdWsk75G2aH7vnkplVbbRNFVgxY/dl/1QbbIiw0s82Pj6pKtUF4a5xh9l8IjpESp/MlB3uOGz0OLlD0fL8GuWesM+Qa2mRc3EFiAq135OANv7WboqsnTSbNa1fOeW4gG8wOWF3Igw1DXJ3tOb7zhzVWNkAydD7u",
+    "file_size":  "8.47 MB",
+    "release_date":  "2026-12-18",
+    "title":  "يتوفر تحديث جديد للمنظومة (V3.9.0)",
+    "changelog":  [
+                      "حماية أقوى للبرنامج والترخيص",
+                      "بيانات المرضى مشفّرة على الجهاز",
+                      "منبّه المؤقتات يرن حتى والنافذة مصغّرة",
+                      "رقم الدعم والواتساب داخل البرنامج"
+                  ]
+}
