@@ -1,16 +1,16 @@
 {
     "has_update":  true,
-    "latest_version":  "3.6.1",
+    "latest_version":  "3.7.0",
     "min_required_version":  "3.0.0",
-    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.6.1/MedicalLabSystem_V3.exe",
-    "sha256":  "b66b9617166bd4d1cfb64be0481bbb5b02e6d91eca7ef256283284ad1cd25ac1",
-    "signature":  "K0hpJvrEfspx4NrK/AkUMLrLy60EvX5/qg/SJ5kcpTvXWTUdGnZpn0M7sflEl4Z39du0Yt49GjsQ/BlEdIGY/d/I2C15AO6AsBZcgO6W3WLMmLuUV1f8FiGwlAcBQG+qkGTVzveeUwDB2XXyWj9VKgPnun9Hu8gI7RMD1e0Uqr1Iy8DobqN6kSAcYBZuYMn+SJDH7D/STk+idFo2nAxUHaoMyWQswDQW0EgsZsRaOT3xhIPdWX6JGQww3+cp0ViwGm/zfWjoB/MMWtvERljRGt3UPYdJP7DqY/Ql+ymrmsMixpl4NFVzhVNboJbBIOkAa4PTKiTt5svvnAedunJYatRZVUy1VEBjdRd0qlRWrg8h6vAjcbo8QxBViMqLAIh0SrE6f4mgWv1Gs3xrllOtcCeYjTh/X245w+ExrqMEQFktjAPG/ipBT8oMcITJ8fGP2dI/Zm2Q9Uc6bvaaZh7zNsmIpriETVvhZAZedieGpPW/HZjq8jNgLTgGCO+SNzjy",
-    "file_size":  "8.88 MB",
+    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.7.0/MedicalLabSystem_V3.exe",
+    "sha256":  "3f370831ef5a8f5e021f88906d8c68a7df530c2d21938ccb981cc6480551f1e1",
+    "signature":  "M7riUgG94T4aJkGqnhocd3ogNGugHZw1hHck08D43Cjvec1H9sto120/ohMfOVMDsDgJ+6fgDRxNZmQf+i+ezAQP4jFKtgU8oTVcR9/ViRITvF/8u89gC6HN9HFSesws9UZrzjiBz/cepS9EChnGn3Eavum1MeURaA8Onky9jBfrexXUqO9fhPnxghycPDIv6pzBHuwg6BHdnjpo9i4qFzEyASmwcSkQR019uSJzj+CJX0Cl+GYMdVhBpcCBtiQZK8F/ruFFbIpQohJWc/UARZKIZHyvvau201vImRi0QEe85guvNNzjysRiKz4n1JmnwfEKBjMwn74EKWde0HzhK2bWjOetD+zRZVL11nox78uE2cmn/hHkQo30+0HFf6SPDZ3fWxjPEv8+rlzTlheMZLFdhDuTEBtjT2cUbRqP8cvBRWyOXpofueCcuVmobUfZAZH1XkVKKMxVlScazsbgoJcSQA9jP9CbtsrXP+jWLwMgej1Wkyzbk3DKQjowYv5i",
+    "file_size":  "8.44 MB",
     "release_date":  "2026-12-14",
-    "title":  "يتوفر تحديث جديد للمنظومة (V3.6.1)",
+    "title":  "يتوفر تحديث جديد للمنظومة (V3.7.0)",
     "changelog":  [
-                      "شكل أرتب: أيقونات موحدة وخط وألوان جديدة",
-                      "الأزرار العامة فوق وشريط عمل واحد",
-                      "قوائم المزيد والمظهر وزر طباعة واحد"
+                      "الاسم الجديد: مِجهر مع شعار وخط جديد",
+                      "تجربة مجانية 7 أيام",
+                      "حماية أقوى للترخيص والواجهة"
                   ]
 }
