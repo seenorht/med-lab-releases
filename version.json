@@ -1,16 +1,1 @@
-{
-    "has_update":  true,
-    "latest_version":  "3.7.0",
-    "min_required_version":  "3.0.0",
-    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.7.0/MedicalLabSystem_V3.exe",
-    "sha256":  "3f370831ef5a8f5e021f88906d8c68a7df530c2d21938ccb981cc6480551f1e1",
-    "signature":  "M7riUgG94T4aJkGqnhocd3ogNGugHZw1hHck08D43Cjvec1H9sto120/ohMfOVMDsDgJ+6fgDRxNZmQf+i+ezAQP4jFKtgU8oTVcR9/ViRITvF/8u89gC6HN9HFSesws9UZrzjiBz/cepS9EChnGn3Eavum1MeURaA8Onky9jBfrexXUqO9fhPnxghycPDIv6pzBHuwg6BHdnjpo9i4qFzEyASmwcSkQR019uSJzj+CJX0Cl+GYMdVhBpcCBtiQZK8F/ruFFbIpQohJWc/UARZKIZHyvvau201vImRi0QEe85guvNNzjysRiKz4n1JmnwfEKBjMwn74EKWde0HzhK2bWjOetD+zRZVL11nox78uE2cmn/hHkQo30+0HFf6SPDZ3fWxjPEv8+rlzTlheMZLFdhDuTEBtjT2cUbRqP8cvBRWyOXpofueCcuVmobUfZAZH1XkVKKMxVlScazsbgoJcSQA9jP9CbtsrXP+jWLwMgej1Wkyzbk3DKQjowYv5i",
-    "file_size":  "8.44 MB",
-    "release_date":  "2026-12-14",
-    "title":  "يتوفر تحديث جديد للمنظومة (V3.7.0)",
-    "changelog":  [
-                      "الاسم الجديد: مِجهر مع شعار وخط جديد",
-                      "تجربة مجانية 7 أيام",
-                      "حماية أقوى للترخيص والواجهة"
-                  ]
-}
+{"has_update": true, "latest_version": "3.8.0", "min_required_version": "3.0.0", "download_url": "https://github.com/seenorht/med-lab-releases/releases/download/v3.8.0/MedicalLabSystem_V3.exe", "sha256": "e487f6c51b95574b178f495834ab9643b5a2e66273554c8215f3c9dad90ee68a", "signature": "qQ7XIA6UWTl9Ju7XQAGvl4JI5hU5ShnKDFhd5LcPBNzseE/e0PSEJFPpoD78IgGeXFi9I9efZwXSk2xA72aruY0AnGJEXN2vsgTXjxXiX68TxLIXqe3WecZkF/zi+hVRTd8a3ZC6P0XgqYusN7uc8Vu7Dw/OXE5xQQy0u0/eC8S10Jod9//QQsxFnn8LgdOt6B363s2VnUKQH6Er6E+m/zMJm22wTkajJJm1c5IvSJg0gHNC/VuVOtyIhgEot/kGzl7AHqW6JpMM/8um4+1UXXDOXqY5lZkbguXdyoVLKyrjJB83oq2MPF8BZvh8OWyf0kO+9+yN51+oTp9eAh2pGu6jqcJiKa8HZ4diaiZU1nRX7nq+yff1qmm5eevv4f6AdYBb8gDtf9mGmrGHo/hc6maoOgxpB3qtYIlNHDCWRKfSKgB00+rdcLFR6Qoj/WKT7zesfy9LxXDrDiHOzyfukuV+QXhbjnDrUHlIWErZwAz0c7Voce3+fffFQMehBU/f", "file_size": "8.45 MB", "release_date": "2026-12-18", "title": "يتوفر تحديث جديد للمنظومة (V3.8.0)", "changelog": ["مؤقتات المختبر (F7) بصوت وتنبيه", "صندوق بسيط: سعر الفحص والشيت وحساب اليوم والشهر وتصدير CSV (F8)", "نسخة فارغة وشاشة أول تشغيل وملف مختبر قابل للتصدير والاستيراد", "تذكير أسبوعي بنسخة احتياطية للأرشيف"]}
