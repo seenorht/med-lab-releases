@@ -1,17 +1,16 @@
 {
     "has_update":  true,
-    "latest_version":  "3.9.1",
+    "latest_version":  "3.9.2",
     "min_required_version":  "3.0.0",
-    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.9.1/MedicalLabSystem_V3.exe",
-    "sha256":  "4c608514433e95d97533b3b7e01e621a191aaa493b0c92a6a05b2f51612ad4e6",
-    "signature":  "rx7+EcscXmZNKZsevlFmVNMYk7h6YT9m0LzBT+q5uUyyti3bYpMYkq4ZKOjSmaPqDEjFO5QUkUGd4JfsKMLLpdoaYyx1L7nDHV7xjbRACpgI6CoaCEj6AZToNLVPd+zwaYo9Wpnu4UdzOJG1b0rpBM080QkVBqRVzGWPo0g0RjvYv3zZdgsgwcbP3QtTV24WfentyyawNicEUgzZxsQJ0Nulu68Voajx5OjEJEUHMA+q5KZTArNfClVQSMwzB9NrXpBL5MehfoVoEYqzhfOlKE3qonsWoBBhhItXyLtYwkzZz2nIx5pMKiMkd5BNmKts1M5DTMIYRgVfDC8ObQ5AitoTpG+DDU/alC/MlHUGMoIUYW98djaJModsTX3f7fnxr9cM+GHdHB4jbMuTpUH4V90p5zLRxxv7gZoZblJnP3cwH6mvv09E/N981ssILiqO1NFR4l1bluQnv6JKo0m4RWIWLF2/b4gX+GIjp/RMvvD5GK0IFsrYYsw87pZXN9Gh",
+    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.9.2/MedicalLabSystem_V3.exe",
+    "sha256":  "72318f8a5c3b95ca77dc795ebeaec91529843e8606946e9de7ad854ee4ec82c0",
+    "signature":  "djcBMkatxHp/p0RbQDPSfwnPmDxlCo60MNbYGzT9Wy0ncWWjg06huX1AUYFJHBYBe2BLKnklnHC/Xfh386mX3DF5Z/dbLgT+BIYv8ZG+I6syNvSrV4jieOFtlCenetDuvS5KfsD0rxMGxKOMrpXuphimVcfNn8sBtG4HWtrf4wOtZsKhLgYG0rJoC0VFOuTNpSGPyWpV7OcHwT6vLm35oOIV5kDG7oHlS+UMCTPcrYtcw65sur2tSbCvpS4WR2Q7g1CqkmURbap/+IPhBcxO6yiHHybHHVDhNzuARVdJSIOe0W4WCRTuUPEDUv2uxSqQ5rrzLCYWm3UoIDYl14Su4M3CB0s1uyPUK3nZ0x0Sg1Dts6EYsJYOWHscGwOWKOP7GjqzjPaJiXA7v+DflEGiWBBFqQhvg1rUJXuaI5C/eD/kNi14CjeRA38VpL3EjWvwmLyaln7+1ZjBGQGv1iqcPFv60L55ouzU9HrJfhi7Cm713Mvp1uC29gVckY1spMs/",
     "file_size":  "8.47 MB",
     "release_date":  "2026-12-22",
-    "title":  "يتوفر تحديث جديد للمنظومة (V3.9.1)",
+    "title":  "يتوفر تحديث جديد للمنظومة (V3.9.2)",
     "changelog":  [
-                      "الأرشيف يتحمّل آلاف التقارير بدون حد",
-                      "رسالة الحفظ تطلع بعد ما ينكتب التقرير على القرص",
-                      "تغيير اسم الحاسبة ما يأثر على الترخيص الجديد",
-                      "نسخ احتياطية يومية أخف على القرص"
+                      "فتح نافذتين سوه ما يضيّع أي تقرير: الجديدة تكمل والقديمة تنقفل",
+                      "المسودة تنحفظ حتى إذا انسد البرنامج بسرعة",
+                      "الأرشيف يتحمّل آلاف التقارير بدون حد"
                   ]
 }
