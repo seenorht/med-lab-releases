@@ -1,17 +1,17 @@
 {
     "has_update":  true,
-    "latest_version":  "3.9.0",
+    "latest_version":  "3.9.1",
     "min_required_version":  "3.0.0",
-    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.9.0/MedicalLabSystem_V3.exe",
-    "sha256":  "163fab84eaef18969d1dadae17f32a52fe58916f47f960bfcbaa4753bdb56fce",
-    "signature":  "LpQHbYdNPAd2pHvywVblIFaSNCGQ2g8k773uzx3o6/1Hrez8EMDAVkrcDBNTqqxuxf6SfGjjlqi6HNCT3oe6ujz3XxhwIAJfgCv8we+Q8W/9dYPOQYm5yVwCsHy68s0uRs+zEkUbOoLqsrCUSnDS7KQ1H9VDg9TEtueP4bSyYqIUlnQJyXb7oxoehvky3NgyWJ2pzCqM5dPwttET4bQc/oWGGQYwS+cyGhwXd2xuEI3w1mRAbkF4TI7zqoLQInumV8MxBL4ZzwVAKM1T/NUN2j8n+I4Bat0dwMQdYGmSld/KYaWrCSQVOO6tVnDunxHtkhXvA2lp6WOVy3nUiH7Cow/ljgt10Yk4zrdWsk75G2aH7vnkplVbbRNFVgxY/dl/1QbbIiw0s82Pj6pKtUF4a5xh9l8IjpESp/MlB3uOGz0OLlD0fL8GuWesM+Qa2mRc3EFiAq135OANv7WboqsnTSbNa1fOeW4gG8wOWF3Igw1DXJ3tOb7zhzVWNkAydD7u",
+    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.9.1/MedicalLabSystem_V3.exe",
+    "sha256":  "4c608514433e95d97533b3b7e01e621a191aaa493b0c92a6a05b2f51612ad4e6",
+    "signature":  "rx7+EcscXmZNKZsevlFmVNMYk7h6YT9m0LzBT+q5uUyyti3bYpMYkq4ZKOjSmaPqDEjFO5QUkUGd4JfsKMLLpdoaYyx1L7nDHV7xjbRACpgI6CoaCEj6AZToNLVPd+zwaYo9Wpnu4UdzOJG1b0rpBM080QkVBqRVzGWPo0g0RjvYv3zZdgsgwcbP3QtTV24WfentyyawNicEUgzZxsQJ0Nulu68Voajx5OjEJEUHMA+q5KZTArNfClVQSMwzB9NrXpBL5MehfoVoEYqzhfOlKE3qonsWoBBhhItXyLtYwkzZz2nIx5pMKiMkd5BNmKts1M5DTMIYRgVfDC8ObQ5AitoTpG+DDU/alC/MlHUGMoIUYW98djaJModsTX3f7fnxr9cM+GHdHB4jbMuTpUH4V90p5zLRxxv7gZoZblJnP3cwH6mvv09E/N981ssILiqO1NFR4l1bluQnv6JKo0m4RWIWLF2/b4gX+GIjp/RMvvD5GK0IFsrYYsw87pZXN9Gh",
     "file_size":  "8.47 MB",
-    "release_date":  "2026-12-18",
-    "title":  "يتوفر تحديث جديد للمنظومة (V3.9.0)",
+    "release_date":  "2026-12-22",
+    "title":  "يتوفر تحديث جديد للمنظومة (V3.9.1)",
     "changelog":  [
-                      "حماية أقوى للبرنامج والترخيص",
-                      "بيانات المرضى مشفّرة على الجهاز",
-                      "منبّه المؤقتات يرن حتى والنافذة مصغّرة",
-                      "رقم الدعم والواتساب داخل البرنامج"
+                      "الأرشيف يتحمّل آلاف التقارير بدون حد",
+                      "رسالة الحفظ تطلع بعد ما ينكتب التقرير على القرص",
+                      "تغيير اسم الحاسبة ما يأثر على الترخيص الجديد",
+                      "نسخ احتياطية يومية أخف على القرص"
                   ]
 }
