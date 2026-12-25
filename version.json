@@ -1,16 +1,18 @@
 {
     "has_update":  true,
-    "latest_version":  "3.9.2",
+    "latest_version":  "3.10.1",
     "min_required_version":  "3.0.0",
-    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.9.2/MedicalLabSystem_V3.exe",
-    "sha256":  "72318f8a5c3b95ca77dc795ebeaec91529843e8606946e9de7ad854ee4ec82c0",
-    "signature":  "djcBMkatxHp/p0RbQDPSfwnPmDxlCo60MNbYGzT9Wy0ncWWjg06huX1AUYFJHBYBe2BLKnklnHC/Xfh386mX3DF5Z/dbLgT+BIYv8ZG+I6syNvSrV4jieOFtlCenetDuvS5KfsD0rxMGxKOMrpXuphimVcfNn8sBtG4HWtrf4wOtZsKhLgYG0rJoC0VFOuTNpSGPyWpV7OcHwT6vLm35oOIV5kDG7oHlS+UMCTPcrYtcw65sur2tSbCvpS4WR2Q7g1CqkmURbap/+IPhBcxO6yiHHybHHVDhNzuARVdJSIOe0W4WCRTuUPEDUv2uxSqQ5rrzLCYWm3UoIDYl14Su4M3CB0s1uyPUK3nZ0x0Sg1Dts6EYsJYOWHscGwOWKOP7GjqzjPaJiXA7v+DflEGiWBBFqQhvg1rUJXuaI5C/eD/kNi14CjeRA38VpL3EjWvwmLyaln7+1ZjBGQGv1iqcPFv60L55ouzU9HrJfhi7Cm713Mvp1uC29gVckY1spMs/",
-    "file_size":  "8.47 MB",
-    "release_date":  "2026-12-22",
-    "title":  "يتوفر تحديث جديد للمنظومة (V3.9.2)",
+    "download_url":  "https://github.com/seenorht/med-lab-releases/releases/download/v3.10.1/MedicalLabSystem_V3.exe",
+    "sha256":  "9b82367096e87dc3e525f9e79081d56c5d2117c32f135d82428c0434af208cb0",
+    "signature":  "haUS3kcRrwkWqzMDFYbU8ZXzFedzNn8ghFrE1iHhwDs/2VR3Lf1+2fTE2eIZZbMpLa0TKHZKgw9ORONP6ja2lSrQnjv/cZISpxHpSaT0bWmW1dz5f0EHDXmx4egKQCF6huxBCV3d4wSkitpGZM+fANrt/hXF1Y0iHYEH0na3JErza4QRDeHSM/3TQzaf65Zdsgg8Sw+y6hDyGVYH4KjPWL8jccKMbWb2R42pbzB3gGu20zMDbaCNqvSM4hBJbVNUX8nrqLOofdu0NAxv17Ev7QNFkpgXgxuvVVeCWtTR5CSczlqBC/BtlSQmQkwiA9u4354xv7tepgKOmdCSqwfgO0nRkb0RnoNnt1Z9OvHIYVPAyfTDpywyhSoH7mFdW5ibfBs9rOZN/HE7845I49gAspQ1phZsSMDgbg9XKxUdi/w5pQ231F2zKJnvjT6a9i2n6BLHEFNgkwmaK1i6oO+aMjvxCFWs0xzEiFTvW6gOXWXbxvSpHlj4KNA2FO7a+Ic0",
+    "file_size":  "8.85 MB",
+    "release_date":  "2026-12-25",
+    "title":  "يتوفر تحديث جديد للمنظومة (V3.10.1)",
     "changelog":  [
-                      "فتح نافذتين سوه ما يضيّع أي تقرير: الجديدة تكمل والقديمة تنقفل",
-                      "المسودة تنحفظ حتى إذا انسد البرنامج بسرعة",
-                      "الأرشيف يتحمّل آلاف التقارير بدون حد"
+                      "باركود وQR يطلعون بكل تصاميم التقرير، ورقمهم خاص بكل زيارة",
+                      "اقرأ الباركود ببحث الأرشيف (أو اكتب رقمه واضغط Enter) والتقرير ينفتح",
+                      "إذا اسم الطبيب فارغ ما ينطبع مكانه شي",
+                      "تعديل المعدل الطبيعي لكل تحليل (ذكر/أنثى) وسكالرات ومنحنيات لشيتات المختبر",
+                      "استيراد ملفات سابقة: Excel وCSV وPDF"
                   ]
 }
